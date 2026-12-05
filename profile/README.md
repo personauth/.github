@@ -8,6 +8,7 @@ identity instead of shipping its own login.
 | --- | --- |
 | [php](https://github.com/personauth/php) | Shared PHP library: e-mail one-time codes, sessions, OAuth 2.1 provider with PKCE S256, RFC 8628 device login, userinfo/revoke, relying-party `Client` with audience binding, SMTP |
 | [personauth-com](https://github.com/personauth/personauth-com) | personauth.com portal on Plesk: login, consent, device approval, discovery (RFC 8414) |
+| [python](https://github.com/personauth/python) | Python surface for personauth identities (repository initialized; no implementation yet) |
 | [subauth](https://github.com/personauth/subauth) | Service-token and mapped-identity verification boundary for Subactor services |
 
 **How projects sign in**
