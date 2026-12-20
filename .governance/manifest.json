@@ -89,7 +89,8 @@
           ".github/workflows/new-project-branch-hygiene.yml",
           ".planfile/*.planfile.yaml",
           ".planfile/config.yaml",
-          "errors/**"
+          "errors/**",
+          "profile/**"
         ]
       },
       "infrastructure": {
